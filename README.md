@@ -48,7 +48,7 @@
 
 ---
 ### 📱Application I use:
-<img src="https://skillicons.dev/icons?i=visualstudio,vscode,postman,idea,obsidian,godot,blender,unreal,unity" />
+<img src="https://skillicons.dev/icons?i=vscode,godot,blender,visualstudio,postman,idea,obsidian,unreal,unity" />
 <img align="left" alt="Notepad++" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/6/69/Notepad%2B%2B_Logo.svg" />
 <img align="left" alt="Draw io" width="40px" src="https://res.cloudinary.com/canonical/image/fetch/f_auto,q_auto,fl_sanitize,w_60,h_60/https://dashboard.snapcraft.io/site_media/appmedia/2019/08/android-chrome-512x512.png" />
 <br />
